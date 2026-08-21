@@ -6,7 +6,7 @@
 /*   By: louka <louka@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/21 13:45:44 by louka             #+#    #+#             */
-/*   Updated: 2026/08/21 14:03:45 by louka            ###   ########.fr       */
+/*   Updated: 2026/08/21 14:08:25 by louka            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ Fixed& Fixed::operator=(const Fixed& fix)
     return *this;
 }
 
-Fixed::Fixed(const Fixed& fix);
+Fixed::Fixed(const Fixed& fix)
 {
     std::cout << "Copy constructor called" << "\n";
     *this = fix;

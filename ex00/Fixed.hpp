@@ -6,13 +6,14 @@
 /*   By: louka <louka@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/21 13:44:38 by louka             #+#    #+#             */
-/*   Updated: 2026/08/21 14:05:28 by louka            ###   ########.fr       */
+/*   Updated: 2026/08/21 14:07:24 by louka            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FIXED_HPP
 #define FIXED_HPP
 
+#include <iostream>
 class Fixed {
 private:
     int _rawBits;
@@ -30,4 +31,4 @@ public:
     
 };
 
-#endif FIXED_HPP
+#endif // FIXED_HPP
