@@ -6,7 +6,7 @@
 /*   By: louka <louka@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/21 13:45:44 by louka             #+#    #+#             */
-/*   Updated: 2026/08/21 14:08:25 by louka            ###   ########.fr       */
+/*   Updated: 2026/08/21 15:56:24 by louka            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,4 +36,14 @@ Fixed::Fixed(const Fixed& fix)
 {
     std::cout << "Copy constructor called" << "\n";
     *this = fix;
+}
+
+int Fixed::getRawBits(void) const
+{
+    return this->_rawBits;
+}
+
+void Fixed::setRawBits(int const raw)
+{
+    this->_rawBits = raw;
 }
