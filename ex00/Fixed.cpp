@@ -6,7 +6,7 @@
 /*   By: louka <louka@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/21 13:45:44 by louka             #+#    #+#             */
-/*   Updated: 2026/08/21 13:54:34 by louka            ###   ########.fr       */
+/*   Updated: 2026/08/21 14:03:45 by louka            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,9 +24,16 @@ Fixed::~Fixed()
 
 Fixed& Fixed::operator=(const Fixed& fix)
 {
+    std::cout << "Copy assignment operator called" << "\n";
     if (this != &fix)
     {
         this->_rawBits = fix.getRawBits();
     }
     return *this;
+}
+
+Fixed::Fixed(const Fixed& fix);
+{
+    std::cout << "Copy constructor called" << "\n";
+    *this = fix;
 }
