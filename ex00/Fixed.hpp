@@ -6,7 +6,7 @@
 /*   By: louka <louka@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/21 13:44:38 by louka             #+#    #+#             */
-/*   Updated: 2026/08/21 14:04:10 by louka            ###   ########.fr       */
+/*   Updated: 2026/08/21 14:05:28 by louka            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 #define FIXED_HPP
 
 class Fixed {
-private:
 private:
     int _rawBits;
     static const int _fractionalBits = 8;
